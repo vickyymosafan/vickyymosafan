@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="GitHub Streak Stats">
+  <style>
+    .title { font: 700 13px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #9a3412; letter-spacing: 0.8px; }
+    .stat { font: 800 26px 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; fill: #0e131b; }
+    .stat-accent { font: 800 26px 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; fill: #9a3412; }
+    .label { font: 600 11.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; fill: #283240; }
+    .date { font: 400 10px 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace; fill: #4b5768; }
+  </style>
+
+  <rect x="0.75" y="0.75" width="493.5" height="193.5" rx="12" fill="#f8f6f0" stroke="#d4cec1" stroke-width="1.5"/>
+
+  <text x="247.5" y="28" class="title" text-anchor="middle">CONTRIBUTION STREAK</text>
+
+  <line x1="165" y1="48" x2="165" y2="174" stroke="#d4cec1" stroke-width="1"/>
+  <line x1="330" y1="48" x2="330" y2="174" stroke="#d4cec1" stroke-width="1"/>
+
+  <g transform="translate(82.5, 108)">
+    <text x="0" y="-8" class="stat" text-anchor="middle">1020</text>
+    <text x="0" y="18" class="label" text-anchor="middle">Total Contributions</text>
+    <text x="0" y="38" class="date" text-anchor="middle">Jun 17, 2016 - Present</text>
+  </g>
+
+  <g transform="translate(247.5, 102)">
+    <circle cx="0" cy="-6" r="38" fill="none" stroke="#e2ddd1" stroke-width="5.5"/>
+    <circle cx="0" cy="-6" r="38" fill="none" stroke="#9a3412" stroke-width="5.5"
+      stroke-dasharray="238.76" stroke-dashoffset="160.26"
+      stroke-linecap="round" transform="rotate(-90 0 -6)"/>
+    <text x="0" y="3" class="stat-accent" text-anchor="middle">120</text>
+    <text x="0" y="52" class="label" text-anchor="middle">Current Streak</text>
+    <text x="0" y="70" class="date" text-anchor="middle">Aug 2, 2026 - Nov 29, 2026</text>
+  </g>
+
+  <g transform="translate(412.5, 108)">
+    <text x="0" y="-8" class="stat" text-anchor="middle">120</text>
+    <text x="0" y="18" class="label" text-anchor="middle">Longest Streak</text>
+    <text x="0" y="38" class="date" text-anchor="middle">Aug 2, 2026 - Nov 29, 2026</text>
+  </g>
+</svg>
