@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 292" width="1200" height="292" role="img" aria-labelledby="bento-t-l">
+  <title id="bento-t-l">Flagship Systems Overview: Craftrig MCP, BuildFlow ERP, NexaPip Marketplace, and Hybrid Retrieval Academic Chatbot</title>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+
+  <!-- Card 01 -->
+  <g transform="translate(1, 1)">
+    <rect width="660" height="136" rx="16" fill="#f8f6f0" stroke="#9a3412" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="24" y="30" class="mono" font-size="10.5" font-weight="700" fill="#9a3412" letter-spacing="1">01 · MCP &amp; AGENTIC GOVERNANCE</text>
+    <rect x="444" y="14" width="194" height="24" rx="12" fill="#fff7ed" stroke="#9a3412" stroke-opacity="0.45"/>
+    <text x="541" y="30" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#9a3412">50/50 TESTS · 13-VP QA</text>
+    <text x="24" y="64" class="sans" font-size="21" font-weight="800" fill="#0e131b">Craftrig MCP Governance Rig</text>
+    <text x="24" y="92" class="sans" font-size="13" fill="#283240">Open-source TypeScript MCP server keeping Claude Code &amp; Antigravity aligned</text>
+    <text x="24" y="112" class="sans" font-size="13" fill="#4b5768">via Kahn DAG plans, exclusive file write locks &amp; automated Playwright A11y audits.</text>
+  </g>
+
+  <!-- Card 02 -->
+  <g transform="translate(677, 1)">
+    <rect width="522" height="136" rx="16" fill="#ffffff" stroke="#d4cec1" stroke-width="1.5"/>
+    <text x="24" y="30" class="mono" font-size="10.5" font-weight="700" fill="#0369a1" letter-spacing="1">02 · ENTERPRISE ERP</text>
+    <rect x="342" y="14" width="158" height="24" rx="12" fill="#f0f9ff" stroke="#0369a1" stroke-opacity="0.45"/>
+    <text x="421" y="30" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#0369a1">12 SLICES · OUTBOX</text>
+    <text x="24" y="64" class="sans" font-size="21" font-weight="800" fill="#0e131b">BuildFlow Construction ERP</text>
+    <text x="24" y="92" class="sans" font-size="13" fill="#283240">Next.js 15 + NestJS CQRS modular monolith for contractors</text>
+    <text x="24" y="112" class="sans" font-size="13" fill="#4b5768">unifying BOQ costing, 3-way procurement &amp; double-entry GL.</text>
+  </g>
+
+  <!-- Card 03 -->
+  <g transform="translate(1, 153)">
+    <rect width="522" height="136" rx="16" fill="#ffffff" stroke="#d4cec1" stroke-width="1.5"/>
+    <text x="24" y="30" class="mono" font-size="10.5" font-weight="700" fill="#b45309" letter-spacing="1">03 · MT5 MARKETPLACE</text>
+    <rect x="332" y="14" width="168" height="24" rx="12" fill="#fff7ed" stroke="#b45309" stroke-opacity="0.45"/>
+    <text x="416" y="30" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#9a3412">LIFETIME IDR · SHA-256</text>
+    <text x="24" y="64" class="sans" font-size="21" font-weight="800" fill="#0e131b">NexaPip Marketplace</text>
+    <text x="24" y="92" class="sans" font-size="13" fill="#283240">Next.js 16 + Prisma 7 Indonesian MT5 Expert Advisor store</text>
+    <text x="24" y="112" class="sans" font-size="13" fill="#4b5768">with Mayar QRIS/VA checkout &amp; verified .ex5 binary vault.</text>
+  </g>
+
+  <!-- Card 04 -->
+  <g transform="translate(539, 153)">
+    <rect width="660" height="136" rx="16" fill="#f8f6f0" stroke="#0369a1" stroke-opacity="0.4" stroke-width="1.5"/>
+    <text x="24" y="30" class="mono" font-size="10.5" font-weight="700" fill="#0369a1" letter-spacing="1">04 · THESIS AI &amp; HYBRID RAG</text>
+    <rect x="424" y="14" width="214" height="24" rx="12" fill="#f0f9ff" stroke="#0369a1" stroke-opacity="0.45"/>
+    <text x="531" y="30" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#0369a1">91.67% RECALL · 26x REDIS</text>
+    <text x="24" y="64" class="sans" font-size="21" font-weight="800" fill="#0e131b">Hybrid Retrieval Academic Chatbot</text>
+    <text x="24" y="92" class="sans" font-size="13" fill="#283240">Supabase pgvector top-50 fused with BM25 via weighted RRF for Cohere Aya 32B,</text>
+    <text x="24" y="112" class="sans" font-size="13" fill="#4b5768">raising MRR to 1.00 and cutting median latency from 18.3s down to 694ms.</text>
+  </g>
+</svg>

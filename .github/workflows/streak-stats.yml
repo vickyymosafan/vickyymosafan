@@ -1,9 +1,9 @@
 name: Generate GitHub Streak Stats
 
 on:
-  # Run every 12 hours
+  # Run every 12 hours (offset 15m from pacman.yml to avoid output branch push races)
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "15 */12 * * *"
 
   # Allow manual trigger
   workflow_dispatch:
@@ -62,7 +62,7 @@ jobs:
           publish_branch: output
           publish_dir: ./dist
           keep_files: true
-          force_orphan: true
-          commit_message: "chore: update streak stats [skip ci]"
+          force_orphan: false
+          commit_message: "chore: update dual-theme streak stats [skip ci]"
           user_name: "github-actions[bot]"
           user_email: "github-actions[bot]@users.noreply.github.com"

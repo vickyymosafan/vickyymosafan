@@ -1,0 +1,10 @@
+# Craftrig MCP local orchestration state & QA evidence
+.craftrig/
+
+# Local build/preview artifacts
+dist/
+node_modules/
+
+# OS metadata
+.DS_Store
+Thumbs.db

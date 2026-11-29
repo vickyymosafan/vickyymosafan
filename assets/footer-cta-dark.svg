@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 172" width="1200" height="172" role="img" aria-labelledby="foot-t-d">
+  <title id="foot-t-d">Structure first. Verify everything. Ship cleanly. Connect with M. Vicky Mosafan.</title>
+  <defs>
+    <clipPath id="foot-clip-d">
+      <rect x="1" y="1" width="1198" height="170" rx="18"/>
+    </clipPath>
+    <linearGradient id="foot-accent-d" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f5a623"/>
+      <stop offset="50%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="foot-glow-d" cx="8%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#f5a623" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#f5a623" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+
+  <rect x="1" y="1" width="1198" height="170" rx="18" fill="#0e121b"/>
+  <g clip-path="url(#foot-clip-d)">
+    <rect x="1" y="1" width="1198" height="170" fill="url(#foot-glow-d)"/>
+    <rect x="1" y="168" width="1198" height="3" fill="url(#foot-accent-d)"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="170" rx="18" fill="none" stroke="#252e40" stroke-width="1.5"/>
+
+  <g transform="translate(44, 42)">
+    <text x="0" y="0" class="mono" font-size="10.5" font-weight="700" fill="#f5a623" letter-spacing="1.2">OPEN TO OPPORTUNITIES · FULL-STACK / FRONTEND / BACKEND</text>
+    <text x="0" y="42" class="sans" font-size="27" font-weight="800" fill="#f5f6f8" letter-spacing="-0.4">Structure first. Verify everything. Ship cleanly.</text>
+    <text x="0" y="76" class="sans" font-size="13.5" fill="#cbd3de">Looking for an engineer who pairs classic architecture with verifiable AI delivery? Let's talk.</text>
+  </g>
+
+  <g transform="translate(766, 26)">
+    <rect width="394" height="118" rx="12" fill="#141a26" stroke="#252e40"/>
+    <text x="18" y="28" class="mono" font-size="11" font-weight="700" fill="#f5a623">WEB </text>
+    <text x="64" y="28" class="mono" font-size="11" fill="#f5f6f8">vickylabs.vercel.app</text>
+    <text x="18" y="54" class="mono" font-size="11" font-weight="700" fill="#38bdf8">3D  </text>
+    <text x="64" y="54" class="mono" font-size="11" fill="#f5f6f8">iamvicky.vercel.app</text>
+    <text x="18" y="80" class="mono" font-size="11" font-weight="700" fill="#fb923c">MCP </text>
+    <text x="64" y="80" class="mono" font-size="11" fill="#cbd3de">github.com/vickyymosafan/mcp-craftrig</text>
+    <text x="18" y="106" class="mono" font-size="11" font-weight="700" fill="#96a3b5">MAIL</text>
+    <text x="64" y="106" class="mono" font-size="11" fill="#cbd3de">mvickymosafan@gmail.com</text>
+  </g>
+</svg>

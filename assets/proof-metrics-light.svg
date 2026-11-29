@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 114" width="1200" height="114" role="img" aria-labelledby="metrics-t-l">
+  <title id="metrics-t-l">Engineering Proof Metrics: 2+ Years, 8 Flagship Systems, 12 ERP Modules, 91.67% RAG Recall, 3.94 GPA</title>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+  <rect x="1" y="1" width="1198" height="112" rx="16" fill="#f8f6f0" stroke="#d4cec1" stroke-width="1.5"/>
+
+  <line x1="240" y1="22" x2="240" y2="92" stroke="#d4cec1" stroke-width="1"/>
+  <line x1="480" y1="22" x2="480" y2="92" stroke="#d4cec1" stroke-width="1"/>
+  <line x1="720" y1="22" x2="720" y2="92" stroke="#d4cec1" stroke-width="1"/>
+  <line x1="960" y1="22" x2="960" y2="92" stroke="#d4cec1" stroke-width="1"/>
+
+  <g transform="translate(120, 0)">
+    <text x="0" y="45" text-anchor="middle" class="sans" font-size="25" font-weight="800" fill="#9a3412">2+ YRS</text>
+    <text x="0" y="68" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#0e131b" letter-spacing="0.8">HANDS-ON CRAFT</text>
+    <text x="0" y="88" text-anchor="middle" class="sans" font-size="11.5" fill="#4b5768">Full-Stack &amp; AI Systems</text>
+  </g>
+
+  <g transform="translate(360, 0)">
+    <text x="0" y="45" text-anchor="middle" class="sans" font-size="25" font-weight="800" fill="#0369a1">8</text>
+    <text x="0" y="68" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#0e131b" letter-spacing="0.8">FLAGSHIP SYSTEMS</text>
+    <text x="0" y="88" text-anchor="middle" class="sans" font-size="11.5" fill="#4b5768">ERP · Market · RAG · MCP</text>
+  </g>
+
+  <g transform="translate(600, 0)">
+    <text x="0" y="45" text-anchor="middle" class="sans" font-size="25" font-weight="800" fill="#9a3412">12 SLICES</text>
+    <text x="0" y="68" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#0e131b" letter-spacing="0.8">BUILDFLOW ERP</text>
+    <text x="0" y="88" text-anchor="middle" class="sans" font-size="11.5" fill="#4b5768">BOQ · 3-Way · Ledger GL</text>
+  </g>
+
+  <g transform="translate(840, 0)">
+    <text x="0" y="45" text-anchor="middle" class="sans" font-size="25" font-weight="800" fill="#0369a1">91.67%</text>
+    <text x="0" y="68" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#0e131b" letter-spacing="0.8">HYBRID RAG RECALL</text>
+    <text x="0" y="88" text-anchor="middle" class="sans" font-size="11.5" fill="#4b5768">MRR 1.00 · 694ms (26x)</text>
+  </g>
+
+  <g transform="translate(1080, 0)">
+    <text x="0" y="45" text-anchor="middle" class="sans" font-size="25" font-weight="800" fill="#b45309">3.94 / 4.00</text>
+    <text x="0" y="68" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#0e131b" letter-spacing="0.8">B.S. INFO SYSTEMS</text>
+    <text x="0" y="88" text-anchor="middle" class="sans" font-size="11.5" fill="#4b5768">Univ. Muhammadiyah Jember</text>
+  </g>
+</svg>
