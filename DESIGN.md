@@ -37,14 +37,14 @@
 | Warm Highlight | `#b45309` | Rich Ochre-Bronze | 5.0:1 (AA) |
 
 ## 3. Information Architecture & Asymmetric UX Rhythm
-1. **Editorial Hero Banner (Dual-Theme SVG)**: Asymmetric 64/36 split pairing display identity + thesis on the left with a live Craftrig execution loop schematic on the right.
-2. **Quick-Jump Navigation & Primary Action Strip**: Single airy bar linking directly to General Portfolio (`vickylabs.vercel.app`), 3D Portfolio (`iamvicky.vercel.app`), Craftrig MCP, LinkedIn, Email, and internal sections.
-3. **Chapter 01 · About Me (The Engineering Philosophy)**: Pull-quote lead followed by the complete first-person engineering story, backed by a compact Dual-Theme Proof Metrics Strip (`2+ Yrs`, `8 Systems`, `12 ERP Modules`, `91.67% Recall`, `3.94 GPA`).
-4. **Chapter 02 · How I Engineer (The 5-Stage Craftrig Pipeline)**: Bespoke Dual-Theme 5-stage SVG workflow diagram (`Specs -> Craftrig MCP -> Modular Build -> Playwright 13-VP QA -> Resilient Ship`) with concise 1-line stage highlights.
-5. **Chapter 03 · Flagship Systems**: Dual-Theme Bento Architecture Strip followed by 4 Spotlight Case Briefs (Craftrig MCP, BuildFlow ERP, NexaPip Marketplace, Hybrid RAG Thesis) + 4 concise Production Systems (Beyond RAG, Arven E-Commerce, Digital Posyandu, Destino Copytrade) + collapsible `<details>` archive for additional shipped work.
+1. **Editorial Hero Banner (Dual-Theme SVG)**: Asymmetric 64/36 split pairing display identity + thesis on the left with a live Craftrig MCP execution console (`40 Tools · 88/88 PASS · 5 MCP Hosts`) on the right.
+2. **Quick-Jump Navigation & Primary Action Strip**: Single airy bar linking directly to General Portfolio (`vickylabs.vercel.app`), 3D Portfolio (`iamvicky.vercel.app`), Craftrig MCP, LinkedIn, MQL5, Email, and internal sections.
+3. **Chapter 01 · About Me (The Engineering Philosophy)**: Pull-quote lead followed by the complete first-person engineering story, backed by a compact Dual-Theme Proof Metrics Strip (`2+ Yrs`, `40 Craftrig Tools`, `12 ERP Slices`, `91.67% Recall`, `3.94 GPA`).
+4. **Chapter 02 · How I Engineer (The 5-Stage Craftrig Pipeline)**: Bespoke Dual-Theme 5-stage SVG workflow diagram (`Blueprint & Lint -> Kahn DAG Autopilot -> Modular Build & SHA-256 I/O -> Zero-Token 13-VP QA -> Anti-Gaming Gate & Ship`) with concise 1-line stage highlights.
+5. **Chapter 03 · Flagship Systems**: Dual-Theme Bento Architecture Strip followed by 4 Spotlight Case Briefs (Craftrig MCP `40 Tools · 88/88 Tests`, BuildFlow ERP, NexaPip Marketplace, Hybrid RAG Thesis) + 4 concise Production Systems (Beyond RAG, Arven E-Commerce, Digital Posyandu, Destino Copytrade) + collapsible `<details>` archive for additional shipped work.
 6. **Chapter 04 · Experience & Engineering Journey**: Clean, ultra-scannable timeline covering Destino Copytrade, MQL5 Market, Digital Posyandu, PT Antosa Architect, and Bank Mandiri x Rakamin.
-7. **Chapter 05 · Technical Arsenal & Credentials**: Structured 6-domain stack matrix (zero rainbow badge walls) paired with Education (UMJ B.S. Information Systems, GPA 3.94/4.00), collapsible Google Cloud Certifications (8 badges), and Leadership highlights.
-8. **Chapter 06 · Live Telemetry & Closing Invitation**: Dual-Theme GitHub Streak SVG (`generate-streak.js`), paired dark/light GitHub Stats & Top Languages cards, dual-theme Pacman graph, and Editorial Footer CTA.
+7. **Chapter 05 · Technical Arsenal & Credentials**: Structured 6-domain responsive Markdown table holding 58 versionless Shields.io `flat-square` badges in uniform Obsidian `#151b27` styling with verified authentic brand icons, paired with Education (UMJ B.S. Information Systems, GPA 3.94/4.00), collapsible Google Cloud Certifications (8 badges), and Leadership highlights.
+8. **Chapter 06 · Live Telemetry & Closing Invitation**: Dual-Theme GitHub Streak SVG (`generate-streak.js`), paired dark/light GitHub Stats & Top Languages cards (`disable_animations=true`), dual-theme Pacman graph, and Editorial Footer CTA.
 
 ## 4. Quality & Responsive Guardrails
 - **R-01 (Dual-Theme Fidelity)**: All SVG assets and dynamic telemetry cards adapt cleanly between `prefers-color-scheme: dark` and `prefers-color-scheme: light`.

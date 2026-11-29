@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 416" width="1200" height="416" role="img" aria-labelledby="pipe-t-l pipe-d-l">
   <title id="pipe-t-l">5-Stage AI-Augmented Engineering Pipeline Governed by Craftrig MCP</title>
-  <desc id="pipe-d-l">Light mode diagram showing the 5 engineering phases: Spec and PRD, Craftrig MCP Orchestration, Modular Full-Stack Build, Automated QA Gate, and Resilient Production Ship.</desc>
+  <desc id="pipe-d-l">Light mode diagram showing the 5 engineering phases: Blueprint Interview and Linter, Multi-Phase Kahn DAG Autopilot, Modular Full-Stack and Zero-Conflict File I/O, Zero-Token Playwright and A11y QA, and Anti-Gaming Quality Gate and Release.</desc>
   <defs>
     <marker id="arr-amber-l" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
       <path d="M 0 1 L 8 5 L 0 9 z" fill="#9a3412"/>
@@ -25,8 +25,8 @@
   <text x="31" y="34" class="mono" font-size="10.5" font-weight="700" fill="#9a3412" letter-spacing="1.2">THE ENGINEERING METHOD</text>
   <text x="31" y="60" class="sans" font-size="22" font-weight="800" fill="#0e131b">5-Stage AI-Augmented Delivery Pipeline</text>
 
-  <rect x="944" y="28" width="225" height="28" rx="14" fill="#ffffff" stroke="#0369a1" stroke-opacity="0.45"/>
-  <text x="1056" y="46" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#0369a1" letter-spacing="0.5">GOVERNED BY CRAFTRIG MCP</text>
+  <rect x="920" y="28" width="249" height="28" rx="14" fill="#ffffff" stroke="#0369a1" stroke-opacity="0.45"/>
+  <text x="1044" y="46" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#0369a1" letter-spacing="0.4">40 TOOLS · 88/88 TESTS PASS</text>
 
   <path d="M 241 206 L 260 206" stroke="#9a3412" stroke-width="2" stroke-dasharray="4,4" class="flow-line" marker-end="url(#arr-amber-l)"/>
   <path d="M 473 206 L 492 206" stroke="#0369a1" stroke-width="2" stroke-dasharray="4,4" class="flow-line" marker-end="url(#arr-blue-l)"/>
@@ -39,15 +39,15 @@
     <rect x="14" y="0" width="182" height="3" rx="1.5" fill="#9a3412"/>
     <rect x="16" y="18" width="32" height="24" rx="6" fill="#fff7ed" stroke="#9a3412" stroke-opacity="0.45"/>
     <text x="32" y="34" text-anchor="middle" class="mono" font-size="11" font-weight="800" fill="#9a3412">01</text>
-    <text x="58" y="34" class="sans" font-size="13.5" font-weight="800" fill="#0e131b">SPEC &amp; PRD</text>
+    <text x="58" y="34" class="sans" font-size="13" font-weight="800" fill="#0e131b">BLUEPRINT</text>
 
     <rect x="14" y="56" width="182" height="132" rx="10" fill="#f8f6f0" stroke="#e2ddd1"/>
-    <text x="24" y="80" class="sans" font-size="12" font-weight="700" fill="#0e131b">Structured PRDs</text>
-    <text x="24" y="96" class="sans" font-size="10.5" fill="#4b5768">Scope &amp; acceptance rules</text>
-    <text x="24" y="122" class="sans" font-size="12" font-weight="700" fill="#0e131b">Database ERDs</text>
-    <text x="24" y="138" class="sans" font-size="10.5" fill="#4b5768">Normalized schemas &amp; keys</text>
-    <text x="24" y="164" class="sans" font-size="12" font-weight="700" fill="#0e131b">OpenAPI &amp; RBAC</text>
-    <text x="24" y="180" class="sans" font-size="10.5" fill="#4b5768">Explicit module contracts</text>
+    <text x="24" y="80" class="sans" font-size="12" font-weight="700" fill="#0e131b">Repo Scanner</text>
+    <text x="24" y="96" class="sans" font-size="10.5" fill="#4b5768">Prefills stack &amp; routes</text>
+    <text x="24" y="122" class="sans" font-size="12" font-weight="700" fill="#0e131b">Adaptive Interview</text>
+    <text x="24" y="138" class="sans" font-size="10.5" fill="#4b5768">Lints spec contradictions</text>
+    <text x="24" y="164" class="sans" font-size="12" font-weight="700" fill="#0e131b">REQ-001..N Contract</text>
+    <text x="24" y="180" class="sans" font-size="10.5" fill="#4b5768">ERD · OpenAPI · RBAC</text>
 
     <rect x="14" y="200" width="182" height="32" rx="8" fill="#fff7ed" stroke="#9a3412" stroke-opacity="0.35"/>
     <text x="105" y="220" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#9a3412">Zero blind prompting</text>
@@ -59,18 +59,18 @@
     <rect x="14" y="0" width="182" height="3" rx="1.5" fill="#0369a1"/>
     <rect x="16" y="18" width="32" height="24" rx="6" fill="#f0f9ff" stroke="#0369a1" stroke-opacity="0.45"/>
     <text x="32" y="34" text-anchor="middle" class="mono" font-size="11" font-weight="800" fill="#0369a1">02</text>
-    <text x="58" y="34" class="sans" font-size="13.5" font-weight="800" fill="#0e131b">CRAFTRIG MCP</text>
+    <text x="58" y="34" class="sans" font-size="13" font-weight="800" fill="#0e131b">CRAFTRIG DAG</text>
 
     <rect x="14" y="56" width="182" height="132" rx="10" fill="#f8f6f0" stroke="#e2ddd1"/>
-    <text x="24" y="80" class="sans" font-size="12" font-weight="700" fill="#0e131b">Kahn Task DAG</text>
-    <text x="24" y="96" class="sans" font-size="10.5" fill="#4b5768">Dependency-ordered plans</text>
-    <text x="24" y="122" class="sans" font-size="12" font-weight="700" fill="#0e131b">File Write Locks</text>
-    <text x="24" y="138" class="sans" font-size="10.5" fill="#4b5768">Zero parallel overwrites</text>
-    <text x="24" y="164" class="sans" font-size="12" font-weight="700" fill="#0e131b">SQLite WAL Gates</text>
-    <text x="24" y="180" class="sans" font-size="10.5" fill="#4b5768">Auditable proof receipts</text>
+    <text x="24" y="80" class="sans" font-size="12" font-weight="700" fill="#0e131b">40 MCP SDK v2 Tools</text>
+    <text x="24" y="96" class="sans" font-size="10.5" fill="#4b5768">Zero hidden LLM or RAG</text>
+    <text x="24" y="122" class="sans" font-size="12" font-weight="700" fill="#0e131b">Kahn Critical Path</text>
+    <text x="24" y="138" class="sans" font-size="10.5" fill="#4b5768">21 portable Agent Skills</text>
+    <text x="24" y="164" class="sans" font-size="12" font-weight="700" fill="#0e131b">Autopilot Loop</text>
+    <text x="24" y="180" class="sans" font-size="10.5" fill="#4b5768">&lt;= 2500-tok task packets</text>
 
     <rect x="14" y="200" width="182" height="32" rx="8" fill="#f0f9ff" stroke="#0369a1" stroke-opacity="0.35"/>
-    <text x="105" y="220" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#0369a1">Claude + Antigravity</text>
+    <text x="105" y="220" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#0369a1">5 MCP hosts aligned</text>
   </g>
 
   <!-- STAGE 03 -->
@@ -79,18 +79,18 @@
     <rect x="14" y="0" width="182" height="3" rx="1.5" fill="#9a3412"/>
     <rect x="16" y="18" width="32" height="24" rx="6" fill="#fff7ed" stroke="#9a3412" stroke-opacity="0.45"/>
     <text x="32" y="34" text-anchor="middle" class="mono" font-size="11" font-weight="800" fill="#9a3412">03</text>
-    <text x="58" y="34" class="sans" font-size="13.5" font-weight="800" fill="#0e131b">MODULAR BUILD</text>
+    <text x="58" y="34" class="sans" font-size="13" font-weight="800" fill="#0e131b">BUILD &amp; LOCKS</text>
 
     <rect x="14" y="56" width="182" height="132" rx="10" fill="#f8f6f0" stroke="#e2ddd1"/>
-    <text x="24" y="80" class="sans" font-size="12" font-weight="700" fill="#0e131b">Next.js 16 &amp; React 19</text>
-    <text x="24" y="96" class="sans" font-size="10.5" fill="#4b5768">Tailwind 4 · Offline PWAs</text>
-    <text x="24" y="122" class="sans" font-size="12" font-weight="700" fill="#0e131b">NestJS · Express · Hono</text>
-    <text x="24" y="138" class="sans" font-size="10.5" fill="#4b5768">CQRS · Outbox · Clean APIs</text>
-    <text x="24" y="164" class="sans" font-size="12" font-weight="700" fill="#0e131b">Postgres &amp; Hybrid RAG</text>
-    <text x="24" y="180" class="sans" font-size="10.5" fill="#4b5768">Prisma · pgvector · Redis</text>
+    <text x="24" y="80" class="sans" font-size="12" font-weight="700" fill="#0e131b">Clean Vertical Slices</text>
+    <text x="24" y="96" class="sans" font-size="10.5" fill="#4b5768">Next.js · NestJS · Prisma</text>
+    <text x="24" y="122" class="sans" font-size="12" font-weight="700" fill="#0e131b">Case-Insensitive Locks</text>
+    <text x="24" y="138" class="sans" font-size="10.5" fill="#4b5768">SHA-256 drift baselines</text>
+    <text x="24" y="164" class="sans" font-size="12" font-weight="700" fill="#0e131b">AsyncMutex Atomic I/O</text>
+    <text x="24" y="180" class="sans" font-size="10.5" fill="#4b5768">Win retry · 0 clobber</text>
 
     <rect x="14" y="200" width="182" height="32" rx="8" fill="#fff7ed" stroke="#9a3412" stroke-opacity="0.35"/>
-    <text x="105" y="220" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#9a3412">Clean vertical slices</text>
+    <text x="105" y="220" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#9a3412">Zero overwrite drift</text>
   </g>
 
   <!-- STAGE 04 -->
@@ -99,15 +99,15 @@
     <rect x="14" y="0" width="182" height="3" rx="1.5" fill="#0369a1"/>
     <rect x="16" y="18" width="32" height="24" rx="6" fill="#f0f9ff" stroke="#0369a1" stroke-opacity="0.45"/>
     <text x="32" y="34" text-anchor="middle" class="mono" font-size="11" font-weight="800" fill="#0369a1">04</text>
-    <text x="58" y="34" class="sans" font-size="13.5" font-weight="800" fill="#0e131b">AUTO QA GATE</text>
+    <text x="58" y="34" class="sans" font-size="13" font-weight="800" fill="#0e131b">ZERO-TOKEN QA</text>
 
     <rect x="14" y="56" width="182" height="132" rx="10" fill="#f8f6f0" stroke="#e2ddd1"/>
     <text x="24" y="80" class="sans" font-size="12" font-weight="700" fill="#0e131b">Playwright 13-VP</text>
     <text x="24" y="96" class="sans" font-size="10.5" fill="#4b5768">320px to 1920px scan</text>
-    <text x="24" y="122" class="sans" font-size="12" font-weight="700" fill="#0e131b">Dual-Theme A11y</text>
-    <text x="24" y="138" class="sans" font-size="10.5" fill="#4b5768">axe-core &amp; WCAG contrast</text>
-    <text x="24" y="164" class="sans" font-size="12" font-weight="700" fill="#0e131b">Jest &amp; Supertest</text>
-    <text x="24" y="180" class="sans" font-size="10.5" fill="#4b5768">API &amp; strict TS checks</text>
+    <text x="24" y="122" class="sans" font-size="12" font-weight="700" fill="#0e131b">Axe + WebGL Guard</text>
+    <text x="24" y="138" class="sans" font-size="10.5" fill="#4b5768">Dark/Light WCAG 2.2 AA</text>
+    <text x="24" y="164" class="sans" font-size="12" font-weight="700" fill="#0e131b">1-Skill Repair Loop</text>
+    <text x="24" y="180" class="sans" font-size="10.5" fill="#4b5768">Runs before QA agents</text>
 
     <rect x="14" y="200" width="182" height="32" rx="8" fill="#f0f9ff" stroke="#0369a1" stroke-opacity="0.35"/>
     <text x="105" y="220" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#0369a1">0 overflow · 0 errors</text>
@@ -119,22 +119,22 @@
     <rect x="14" y="0" width="182" height="3" rx="1.5" fill="#b45309"/>
     <rect x="16" y="18" width="32" height="24" rx="6" fill="#fef3c7" stroke="#b45309" stroke-opacity="0.45"/>
     <text x="32" y="34" text-anchor="middle" class="mono" font-size="11" font-weight="800" fill="#9a3412">05</text>
-    <text x="58" y="34" class="sans" font-size="13.5" font-weight="800" fill="#0e131b">RESILIENT SHIP</text>
+    <text x="58" y="34" class="sans" font-size="13" font-weight="800" fill="#0e131b">GATE &amp; SHIP</text>
 
     <rect x="14" y="56" width="182" height="132" rx="10" fill="#f8f6f0" stroke="#e2ddd1"/>
-    <text x="24" y="80" class="sans" font-size="12" font-weight="700" fill="#0e131b">Edge &amp; Cloud CI/CD</text>
-    <text x="24" y="96" class="sans" font-size="10.5" fill="#4b5768">Vercel · Workers · Railway</text>
-    <text x="24" y="122" class="sans" font-size="12" font-weight="700" fill="#0e131b">Multi-LLM Failover</text>
-    <text x="24" y="138" class="sans" font-size="10.5" fill="#4b5768">4-provider auto fallback</text>
-    <text x="24" y="164" class="sans" font-size="12" font-weight="700" fill="#0e131b">Hot Cache &amp; Sync</text>
-    <text x="24" y="180" class="sans" font-size="10.5" fill="#4b5768">Redis 26x · Dexie offline</text>
+    <text x="24" y="80" class="sans" font-size="12" font-weight="700" fill="#0e131b">Anti-Gaming Gate</text>
+    <text x="24" y="96" class="sans" font-size="10.5" fill="#4b5768">Plan-scoped proof IDs</text>
+    <text x="24" y="122" class="sans" font-size="12" font-weight="700" fill="#0e131b">Disk fileSyncAudit</text>
+    <text x="24" y="138" class="sans" font-size="10.5" fill="#4b5768">Stale-tab guard active</text>
+    <text x="24" y="164" class="sans" font-size="12" font-weight="700" fill="#0e131b">Commits 1.0.0 + CI</text>
+    <text x="24" y="180" class="sans" font-size="10.5" fill="#4b5768">noPush · Edge deploy</text>
 
     <rect x="14" y="200" width="182" height="32" rx="8" fill="#fff7ed" stroke="#b45309" stroke-opacity="0.35"/>
-    <text x="105" y="220" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#9a3412">Production verified</text>
+    <text x="105" y="220" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#9a3412">Verified to last</text>
   </g>
 
   <rect x="31" y="362" width="1138" height="34" rx="10" fill="#ffffff" stroke="#d4cec1"/>
   <rect x="41" y="369" width="84" height="20" rx="5" fill="#fff7ed" stroke="#9a3412" stroke-opacity="0.45"/>
   <text x="83" y="382.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="800" fill="#9a3412">INVARIANT</text>
-  <text x="138" y="383" class="sans" font-size="12" font-weight="600" fill="#283240">Structure first  ·  Lock file ownership  ·  Verify across 13 screens &amp; dual themes  ·  Ship cleanly</text>
+  <text x="138" y="383" class="sans" font-size="12" font-weight="600" fill="#283240">Zero hidden LLMs  ·  SHA-256 file locks  ·  Zero-token 13-VP &amp; Axe QA  ·  Anti-gaming gate &amp; noPush commits</text>
 </svg>

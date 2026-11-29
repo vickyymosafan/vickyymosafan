@@ -107,39 +107,39 @@
     <text x="68" y="24" class="mono" font-size="11" font-weight="600" fill="#cbd3de">craftrig-mcp :: execution.dag</text>
 
     <rect x="320" y="9" width="84" height="22" rx="11" fill="#241c10" stroke="#f5a623" stroke-opacity="0.5"/>
-    <text x="362" y="23.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#ffba42">50/50 PASS</text>
+    <text x="362" y="23.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#ffba42">88/88 PASS</text>
 
     <!-- Pipeline Rows -->
     <g transform="translate(18, 56)">
       <!-- Row 1 -->
       <rect x="0" y="0" width="382" height="34" rx="8" fill="#111723" stroke="#232c3d"/>
       <text x="12" y="21" class="mono" font-size="11" font-weight="700" fill="#f5a623">01</text>
-      <text x="36" y="21" class="sans" font-size="12" font-weight="600" fill="#f5f6f8">PRDs + ERDs + OpenAPI 3.1</text>
-      <text x="370" y="21" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#38bdf8">LOCKED</text>
+      <text x="36" y="21" class="sans" font-size="12" font-weight="600" fill="#f5f6f8">Blueprint Interview &amp; Linter</text>
+      <text x="370" y="21" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#38bdf8">REQ-IDs</text>
 
       <!-- Row 2 -->
       <rect x="0" y="42" width="382" height="34" rx="8" fill="#111723" stroke="#232c3d"/>
       <text x="12" y="63" class="mono" font-size="11" font-weight="700" fill="#38bdf8">02</text>
-      <text x="36" y="63" class="sans" font-size="12" font-weight="600" fill="#f5f6f8">Kahn DAG + Exclusive File Locks</text>
-      <text x="370" y="63" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#f5a623">0 DRIFT</text>
+      <text x="36" y="63" class="sans" font-size="12" font-weight="600" fill="#f5f6f8">Kahn DAG · 40 MCP Tools</text>
+      <text x="370" y="63" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#f5a623">5 HOSTS</text>
 
       <!-- Row 3 -->
       <rect x="0" y="84" width="382" height="34" rx="8" fill="#111723" stroke="#232c3d"/>
       <text x="12" y="105" class="mono" font-size="11" font-weight="700" fill="#f5a623">03</text>
-      <text x="36" y="105" class="sans" font-size="12" font-weight="600" fill="#f5f6f8">Full-Stack + Weighted RRF RAG</text>
-      <text x="370" y="105" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#38bdf8">91.67%</text>
+      <text x="36" y="105" class="sans" font-size="12" font-weight="600" fill="#f5f6f8">Full-Stack + SHA-256 Locks</text>
+      <text x="370" y="105" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#38bdf8">0 DRIFT</text>
 
       <!-- Row 4 -->
       <rect x="0" y="126" width="382" height="34" rx="8" fill="#111723" stroke="#232c3d"/>
       <text x="12" y="147" class="mono" font-size="11" font-weight="700" fill="#38bdf8">04</text>
-      <text x="36" y="147" class="sans" font-size="12" font-weight="600" fill="#f5f6f8">Playwright 13-VP + WCAG A11y</text>
+      <text x="36" y="147" class="sans" font-size="12" font-weight="600" fill="#f5f6f8">Zero-Token 13-VP + Axe QA</text>
       <text x="370" y="147" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#f5a623">0 ERRORS</text>
 
       <!-- Row 5 -->
       <rect x="0" y="168" width="382" height="34" rx="8" fill="#111723" stroke="#232c3d"/>
       <text x="12" y="189" class="mono" font-size="11" font-weight="700" fill="#fb923c">05</text>
-      <text x="36" y="189" class="sans" font-size="12" font-weight="600" fill="#f5f6f8">Edge Deploy + 4-LLM Failover</text>
-      <text x="370" y="189" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#38bdf8">SHIPPED</text>
+      <text x="36" y="189" class="sans" font-size="12" font-weight="600" fill="#f5f6f8">Anti-Gaming Gate + Commit</text>
+      <text x="370" y="189" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#38bdf8">NO PUSH</text>
 
       <!-- Footer Metadata Rail -->
       <line x1="0" y1="216" x2="382" y2="216" stroke="#232c3d" stroke-width="1"/>

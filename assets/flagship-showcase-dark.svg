@@ -19,11 +19,11 @@
   <g transform="translate(1, 1)">
     <rect width="660" height="136" rx="16" fill="url(#amber-glow-card)" stroke="#f5a623" stroke-opacity="0.45" stroke-width="1.5"/>
     <text x="24" y="30" class="mono" font-size="10.5" font-weight="700" fill="#f5a623" letter-spacing="1">01 · MCP &amp; AGENTIC GOVERNANCE</text>
-    <rect x="444" y="14" width="194" height="24" rx="12" fill="#261d10" stroke="#f5a623" stroke-opacity="0.45"/>
-    <text x="541" y="30" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#ffba42">50/50 TESTS · 13-VP QA</text>
+    <rect x="440" y="14" width="198" height="24" rx="12" fill="#261d10" stroke="#f5a623" stroke-opacity="0.45"/>
+    <text x="539" y="30" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#ffba42">40 TOOLS · 88/88 TESTS</text>
     <text x="24" y="64" class="sans" font-size="21" font-weight="800" fill="#f5f6f8">Craftrig MCP Governance Rig</text>
-    <text x="24" y="92" class="sans" font-size="13" fill="#cbd3de">Open-source TypeScript MCP server keeping Claude Code &amp; Antigravity aligned</text>
-    <text x="24" y="112" class="sans" font-size="13" fill="#96a3b5">via Kahn DAG plans, exclusive file write locks &amp; automated Playwright A11y audits.</text>
+    <text x="24" y="92" class="sans" font-size="13" fill="#cbd3de">Deterministic TypeScript control layer (zero hidden LLMs) across 5 MCP hosts</text>
+    <text x="24" y="112" class="sans" font-size="13" fill="#96a3b5">with Kahn DAG autopilot, SHA-256 file locks &amp; zero-token 13-VP Playwright QA.</text>
   </g>
 
   <!-- Card 02 (Top-Right 44%): BuildFlow ERP -->
